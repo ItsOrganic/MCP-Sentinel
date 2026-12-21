@@ -1,0 +1,12 @@
+# binaries
+/nhi-probe
+/mcpload
+# raw, unredacted lab data and exported cloud configs: never commit
+/raw/
+*.bundle.json
+inv.json
+# local lab captures and results
+/captures/
+/results/
+# fuzz corpora are regenerated locally
+**/testdata/fuzz/

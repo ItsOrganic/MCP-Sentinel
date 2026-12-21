@@ -1,0 +1,70 @@
+[
+  {
+    "ts": "2026-11-12T16:41:27.389321861Z",
+    "source": "mcp-proxy",
+    "kind": "holds",
+    "target": "mcp:github",
+    "nhi": "e93b2a0d6ebc"
+  },
+  {
+    "ts": "2026-11-12T16:41:27.389321861Z",
+    "source": "mcp-proxy",
+    "kind": "holds",
+    "target": "mcp:github",
+    "nhi": "7fdb5d918081"
+  },
+  {
+    "ts": "2026-11-12T16:41:27.389321861Z",
+    "source": "mcp-proxy",
+    "session": "stdio-7b03fac16b970491",
+    "span": "7342a2f31392320f",
+    "agent": "coder",
+    "kind": "tool_call",
+    "target": "mcp:github/search_repositories"
+  },
+  {
+    "ts": "2026-11-12T17:14:48.580242002Z",
+    "source": "mcp-proxy",
+    "session": "stdio-7b03fac16b970491",
+    "span": "c4c6f91970c0fb4c",
+    "agent": "coder",
+    "kind": "tool_call",
+    "target": "mcp:github/search_repositories"
+  },
+  {
+    "ts": "2026-11-13T08:31:54.844245986Z",
+    "source": "mcp-proxy",
+    "session": "stdio-7b03fac16b970491",
+    "span": "915b94a0c16fb1f0",
+    "agent": "coder",
+    "kind": "tool_call",
+    "target": "mcp:github/list_commits"
+  },
+  {
+    "ts": "2026-11-13T08:31:55.880078907Z",
+    "source": "mcp-proxy",
+    "session": "stdio-7b03fac16b970491",
+    "span": "da07b607de74c098",
+    "agent": "coder",
+    "kind": "tool_call",
+    "target": "mcp:github/search_issues"
+  },
+  {
+    "ts": "2026-11-13T08:31:56.904062987Z",
+    "source": "mcp-proxy",
+    "session": "stdio-7b03fac16b970491",
+    "span": "eb149ed8e88bcc86",
+    "agent": "coder",
+    "kind": "tool_call",
+    "target": "mcp:github/search_repositories"
+  },
+  {
+    "ts": "2026-11-13T08:32:14.777832583Z",
+    "source": "mcp-proxy",
+    "session": "stdio-7b03fac16b970491",
+    "span": "e9964ee034624a49",
+    "agent": "coder",
+    "kind": "tool_call",
+    "target": "mcp:github/get_file_contents"
+  }
+]
